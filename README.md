@@ -1,5 +1,7 @@
 # Fluxo — Quadro Kanban
 
+![Tela do projeto](screenshot.png)
+
 Quadro de tarefas estilo Kanban, com arrastar-e-soltar, totalmente funcional sem
 backend nem banco de dados — os dados ficam salvos no próprio navegador (localStorage).
 
